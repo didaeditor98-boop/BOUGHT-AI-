@@ -1,0 +1,5 @@
+{
+  "name": "CineGen AI",
+  "description": "A cinematic scene generation tool powered by Gemini Nano Banana (Flash Image). Upload character and style references to generate consistent, directed AI scenes.",
+  "requestFramePermissions": []
+}
